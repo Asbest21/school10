@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Школа №10 - Рейтинг учеников</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1>🎓 Школа №10</h1>
+            <div class="nav-links">
+                <a href="index.html" class="active">Главная</a>
+                <a href="vote.html">Голосование</a>
+                <a href="admin.html" class="admin-link">Админ</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Топ-100 самых крутых учеников</h2>
+            <p>Голосуйте за лучших учеников нашей школы!</p>
+            <a href="vote.html" class="btn-primary">Начать голосование</a>
+        </section>
+
+        <section class="top-students">
+            <h2>🏆 Топ учеников</h2>
+            <div id="topStudentsList" class="students-grid">
+                <!-- Сюда будут загружаться ученики -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Модальное окно для регистрации -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Регистрация ученика</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="studentName">Ваше имя:</label>
+                    <input type="text" id="studentName" required>
+                </div>
+                <div class="form-group">
+                    <label for="studentPhoto">Ваше фото:</label>
+                    <input type="file" id="studentPhoto" accept="image/*" required>
+                </div>
+                <div class="form-group">
+                    <label for="studentClass">Класс:</label>
+                    <input type="text" id="studentClass" placeholder="Например: 10А" required>
+                </div>
+                <button type="submit" class="btn-primary">Отправить на модерацию</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

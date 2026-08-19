@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель - Школа №10</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1>🎓 Школа №10 - Админ</h1>
+            <div class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="vote.html">Голосование</a>
+                <a href="admin.html" class="active admin-link">Админ</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="admin-login" id="adminLogin">
+            <h2>Вход для администратора</h2>
+            <form id="adminLoginForm">
+                <div class="form-group">
+                    <label for="adminPassword">Пароль:</label>
+                    <input type="password" id="adminPassword" required>
+                </div>
+                <button type="submit" class="btn-primary">Войти</button>
+            </form>
+        </div>
+
+        <div class="admin-panel" id="adminPanel" style="display: none;">
+            <h2>Панель управления</h2>
+            
+            <div class="admin-tabs">
+                <button class="tab-btn active" onclick="showTab('pending')">Ожидают модерации</button>
+                <button class="tab-btn" onclick="showTab('approved')">Подтвержденные</button>
+                <button class="tab-btn" onclick="showTab('rejected')">Отклоненные</button>
+                <button class="tab-btn" onclick="showTab('statistics')">Статистика</button>
+            </div>
+
+            <div id="pendingTab" class="tab-content">
+                <h3>Заявки на модерацию</h3>
+                <div id="pendingStudents" class="admin-list"></div>
+            </div>
+
+            <div id="approvedTab" class="tab-content" style="display: none;">
+                <h3>Подтвержденные ученики</h3>
+                <div id="approvedStudents" class="admin-list"></div>
+            </div>
+
+            <div id="rejectedTab" class="tab-content" style="display: none;">
+                <h3>Отклоненные ученики</h3>
+                <div id="rejectedStudents" class="admin-list"></div>
+            </div>
+
+            <div id="statisticsTab" class="tab-content" style="display: none;">
+                <h3>Статистика голосования</h3>
+                <div id="statistics" class="statistics"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

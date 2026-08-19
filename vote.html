@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Голосование - Школа №10</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1>🎓 Школа №10</h1>
+            <div class="nav-links">
+                <a href="index.html">Главная</a>
+                <a href="vote.html" class="active">Голосование</a>
+                <a href="admin.html" class="admin-link">Админ</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="vote-header">
+            <h2>Голосование</h2>
+            <p>Выберите, кто круче!</p>
+            <div class="vote-progress">
+                <span>Осталось выборов: <span id="votesLeft">10</span></span>
+            </div>
+        </div>
+
+        <div class="vote-area">
+            <div class="vote-card" id="leftCard" onclick="vote('left')">
+                <img id="leftPhoto" src="" alt="Ученик">
+                <h3 id="leftName"></h3>
+                <p id="leftClass"></p>
+                <button class="vote-btn">👈 Выбрать</button>
+            </div>
+            
+            <div class="vs-divider">
+                <span>VS</span>
+            </div>
+            
+            <div class="vote-card" id="rightCard" onclick="vote('right')">
+                <img id="rightPhoto" src="" alt="Ученик">
+                <h3 id="rightName"></h3>
+                <p id="rightClass"></p>
+                <button class="vote-btn">Выбрать 👉</button>
+            </div>
+        </div>
+
+        <div id="voteResult" class="vote-result" style="display: none;">
+            <h3>Спасибо за голосование!</h3>
+            <p>Вы можете проголосовать снова завтра.</p>
+            <a href="index.html" class="btn-primary">На главную</a>
+        </div>
+    </main>
+
+    <script src="js/vote.js"></script>
+</body>
+</html>
